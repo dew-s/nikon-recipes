@@ -17,7 +17,7 @@ The NP3 layout was reverse-engineered from Nikon Picture Control files:
     0x08 Contrast (legacy)                raw-128 / 4
     0x0a Saturation (legacy)              raw-128 / 4
     0x0b Hue (legacy)                     raw-128 / 4
-    0x14 Brightness                       raw-128
+    0x14 Brightness                       raw-128 (not converted; not shown in NX Studio for Flexible Color)
     0x16 Mid-range sharpening             raw-128 / 4   (-5 .. 5)
     0x19 Contrast                         raw-128       (-100 .. 100)
     0x1a Highlights                       raw-128
@@ -223,9 +223,8 @@ def build_settings(info):
     mid = slider(rec, 0x16, 0.25)
     if mid is not None:
         s["Texture"] = clamp(rnd(mid * 10), -100, 100)
-    bright = slider(rec, 0x14)
-    if bright is not None and bright:
-        s["Exposure2012"] = round(bright * 0.1, 2)
+    # 0x14 (overall Brightness, only +-1 in 8 recipes) is deliberately not converted: NX Studio
+    # shows no such control for Flexible Color recipes, so its effect and units are unconfirmed.
 
     for tid, key in [(0x19, "Contrast2012"), (0x1A, "Highlights2012"), (0x1B, "Shadows2012"),
                      (0x1C, "Whites2012"), (0x1D, "Blacks2012"), (0x1E, "Saturation")]:

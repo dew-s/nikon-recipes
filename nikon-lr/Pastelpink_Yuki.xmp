@@ -30,7 +30,6 @@
    crs:HasSettings="True"
    crs:Clarity2012="+15"
    crs:Texture="+30"
-   crs:Exposure2012="+0.10"
    crs:Contrast2012="0"
    crs:Highlights2012="0"
    crs:Shadows2012="0"
