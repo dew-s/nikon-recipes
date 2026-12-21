@@ -1,0 +1,8 @@
+# Source recipes: a local clone of someone else's repository, used only as converter input.
+# Never committed here; update it with `git pull` inside that folder.
+nikon-recipes/
+
+# Build output and caches
+*.zip
+__pycache__/
+*.pyc

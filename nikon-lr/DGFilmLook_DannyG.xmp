@@ -1,0 +1,129 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="05DC80EBD235501CB92B7CE024EEA77E"
+   crs:SupportsAmount2="True"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="16.0"
+   crs:ProcessVersion="15.4"
+   crs:ToneCurveName2012="Linear"
+   crs:ParametricShadows="0"
+   crs:ParametricDarks="0"
+   crs:ParametricLights="0"
+   crs:ParametricHighlights="0"
+   crs:ParametricShadowSplit="25"
+   crs:ParametricMidtoneSplit="50"
+   crs:ParametricHighlightSplit="75"
+   crs:HasSettings="True"
+   crs:Clarity2012="-3"
+   crs:Texture="+10"
+   crs:Contrast2012="0"
+   crs:Highlights2012="-50"
+   crs:Shadows2012="-57"
+   crs:Whites2012="0"
+   crs:Blacks2012="+8"
+   crs:Saturation="-5"
+   crs:HueAdjustmentRed="0"
+   crs:SaturationAdjustmentRed="0"
+   crs:LuminanceAdjustmentRed="-22"
+   crs:HueAdjustmentOrange="0"
+   crs:SaturationAdjustmentOrange="-10"
+   crs:LuminanceAdjustmentOrange="-5"
+   crs:HueAdjustmentYellow="-5"
+   crs:SaturationAdjustmentYellow="-20"
+   crs:LuminanceAdjustmentYellow="-10"
+   crs:HueAdjustmentGreen="+1"
+   crs:SaturationAdjustmentGreen="-10"
+   crs:LuminanceAdjustmentGreen="-12"
+   crs:HueAdjustmentAqua="+3"
+   crs:SaturationAdjustmentAqua="-20"
+   crs:LuminanceAdjustmentAqua="-19"
+   crs:HueAdjustmentBlue="0"
+   crs:SaturationAdjustmentBlue="-20"
+   crs:LuminanceAdjustmentBlue="-33"
+   crs:HueAdjustmentPurple="-5"
+   crs:SaturationAdjustmentPurple="-16"
+   crs:LuminanceAdjustmentPurple="-33"
+   crs:HueAdjustmentMagenta="0"
+   crs:SaturationAdjustmentMagenta="-12"
+   crs:LuminanceAdjustmentMagenta="-30"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeGlobalLum="0"
+   crs:SplitToningHighlightHue="65"
+   crs:SplitToningHighlightSaturation="30"
+   crs:ColorGradeHighlightLum="0"
+   crs:ColorGradeMidtoneHue="42"
+   crs:ColorGradeMidtoneSat="11"
+   crs:ColorGradeMidtoneLum="0"
+   crs:SplitToningShadowHue="218"
+   crs:SplitToningShadowSaturation="14"
+   crs:ColorGradeShadowLum="0"
+   crs:ColorGradeBlending="50"
+   crs:SplitToningBalance="0"
+   crs:ConvertToGrayscale="False">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">DGFilmLook_DannyG</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Nikon Recipes - Nikon Creators</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

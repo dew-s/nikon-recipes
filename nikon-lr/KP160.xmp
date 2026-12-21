@@ -1,0 +1,137 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="2775DD622C285A1FB6C0557582454FAE"
+   crs:SupportsAmount2="True"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="16.0"
+   crs:ProcessVersion="15.4"
+   crs:ToneCurveName2012="Custom"
+   crs:ParametricShadows="0"
+   crs:ParametricDarks="0"
+   crs:ParametricLights="0"
+   crs:ParametricHighlights="0"
+   crs:ParametricShadowSplit="25"
+   crs:ParametricMidtoneSplit="50"
+   crs:ParametricHighlightSplit="75"
+   crs:HasSettings="True"
+   crs:Clarity2012="-3"
+   crs:Texture="-3"
+   crs:Contrast2012="0"
+   crs:Highlights2012="0"
+   crs:Shadows2012="0"
+   crs:Whites2012="0"
+   crs:Blacks2012="0"
+   crs:Saturation="-10"
+   crs:HueAdjustmentRed="+20"
+   crs:SaturationAdjustmentRed="-8"
+   crs:LuminanceAdjustmentRed="0"
+   crs:HueAdjustmentOrange="0"
+   crs:SaturationAdjustmentOrange="0"
+   crs:LuminanceAdjustmentOrange="-5"
+   crs:HueAdjustmentYellow="+3"
+   crs:SaturationAdjustmentYellow="+15"
+   crs:LuminanceAdjustmentYellow="0"
+   crs:HueAdjustmentGreen="+22"
+   crs:SaturationAdjustmentGreen="-45"
+   crs:LuminanceAdjustmentGreen="0"
+   crs:HueAdjustmentAqua="0"
+   crs:SaturationAdjustmentAqua="-19"
+   crs:LuminanceAdjustmentAqua="+10"
+   crs:HueAdjustmentBlue="-35"
+   crs:SaturationAdjustmentBlue="-12"
+   crs:LuminanceAdjustmentBlue="+15"
+   crs:HueAdjustmentPurple="+18"
+   crs:SaturationAdjustmentPurple="-44"
+   crs:LuminanceAdjustmentPurple="+29"
+   crs:HueAdjustmentMagenta="+35"
+   crs:SaturationAdjustmentMagenta="-15"
+   crs:LuminanceAdjustmentMagenta="0"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeGlobalLum="0"
+   crs:SplitToningHighlightHue="58"
+   crs:SplitToningHighlightSaturation="10"
+   crs:ColorGradeHighlightLum="0"
+   crs:ColorGradeMidtoneHue="47"
+   crs:ColorGradeMidtoneSat="0"
+   crs:ColorGradeMidtoneLum="0"
+   crs:SplitToningShadowHue="132"
+   crs:SplitToningShadowSaturation="3"
+   crs:ColorGradeShadowLum="-15"
+   crs:ColorGradeBlending="10"
+   crs:SplitToningBalance="0"
+   crs:ConvertToGrayscale="False">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">KP160</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Nikon Recipes - Third Party Creators - Stephen Morais</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 4</rdf:li>
+     <rdf:li>34, 30</rdf:li>
+     <rdf:li>82, 76</rdf:li>
+     <rdf:li>118, 117</rdf:li>
+     <rdf:li>194, 203</rdf:li>
+     <rdf:li>227, 231</rdf:li>
+     <rdf:li>244, 245</rdf:li>
+     <rdf:li>249, 249</rdf:li>
+     <rdf:li>254, 252</rdf:li>
+     <rdf:li>255, 252</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

@@ -1,0 +1,131 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="2C562EC23ED4508FADA34049A2540648"
+   crs:SupportsAmount2="True"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="16.0"
+   crs:ProcessVersion="15.4"
+   crs:ToneCurveName2012="Linear"
+   crs:ParametricShadows="0"
+   crs:ParametricDarks="0"
+   crs:ParametricLights="0"
+   crs:ParametricHighlights="0"
+   crs:ParametricShadowSplit="25"
+   crs:ParametricMidtoneSplit="50"
+   crs:ParametricHighlightSplit="75"
+   crs:HasSettings="True"
+   crs:Clarity2012="+5"
+   crs:Texture="+10"
+   crs:Contrast2012="+85"
+   crs:Highlights2012="-65"
+   crs:Shadows2012="+10"
+   crs:Whites2012="-15"
+   crs:Blacks2012="-13"
+   crs:Saturation="-28"
+   crs:HueAdjustmentRed="-5"
+   crs:SaturationAdjustmentRed="+40"
+   crs:LuminanceAdjustmentRed="+20"
+   crs:HueAdjustmentOrange="+25"
+   crs:SaturationAdjustmentOrange="+55"
+   crs:LuminanceAdjustmentOrange="-5"
+   crs:HueAdjustmentYellow="0"
+   crs:SaturationAdjustmentYellow="+85"
+   crs:LuminanceAdjustmentYellow="-10"
+   crs:HueAdjustmentGreen="-20"
+   crs:SaturationAdjustmentGreen="+65"
+   crs:LuminanceAdjustmentGreen="-30"
+   crs:HueAdjustmentAqua="+15"
+   crs:SaturationAdjustmentAqua="+5"
+   crs:LuminanceAdjustmentAqua="-10"
+   crs:HueAdjustmentBlue="-15"
+   crs:SaturationAdjustmentBlue="+60"
+   crs:LuminanceAdjustmentBlue="+20"
+   crs:HueAdjustmentPurple="+25"
+   crs:SaturationAdjustmentPurple="+50"
+   crs:LuminanceAdjustmentPurple="+40"
+   crs:HueAdjustmentMagenta="-4"
+   crs:SaturationAdjustmentMagenta="+22"
+   crs:LuminanceAdjustmentMagenta="+9"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeGlobalLum="0"
+   crs:SplitToningHighlightHue="40"
+   crs:SplitToningHighlightSaturation="10"
+   crs:ColorGradeHighlightLum="+30"
+   crs:ColorGradeMidtoneHue="39"
+   crs:ColorGradeMidtoneSat="7"
+   crs:ColorGradeMidtoneLum="-15"
+   crs:SplitToningShadowHue="342"
+   crs:SplitToningShadowSaturation="0"
+   crs:ColorGradeShadowLum="-62"
+   crs:ColorGradeBlending="0"
+   crs:SplitToningBalance="+85"
+   crs:ConvertToGrayscale="False">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Filmstill's Astia</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Nikon Recipes - Third Party Creators - Filmstill</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Instagram : @Nikonrecipes / @Filmstill__
+Facebook : Nikon Imaging Cloud Recipes
+Threads / Reddit : @Filmstill__</rdf:li>
+    </rdf:Alt>
+   </crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

@@ -1,0 +1,133 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="D200308F3F1D56DEA79491304C433D61"
+   crs:SupportsAmount2="True"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="16.0"
+   crs:ProcessVersion="15.4"
+   crs:ToneCurveName2012="Custom"
+   crs:ParametricShadows="0"
+   crs:ParametricDarks="0"
+   crs:ParametricLights="0"
+   crs:ParametricHighlights="0"
+   crs:ParametricShadowSplit="25"
+   crs:ParametricMidtoneSplit="50"
+   crs:ParametricHighlightSplit="75"
+   crs:HasSettings="True"
+   crs:Clarity2012="-3"
+   crs:Texture="+10"
+   crs:Contrast2012="0"
+   crs:Highlights2012="0"
+   crs:Shadows2012="0"
+   crs:Whites2012="0"
+   crs:Blacks2012="0"
+   crs:Saturation="+25"
+   crs:HueAdjustmentRed="+6"
+   crs:SaturationAdjustmentRed="-15"
+   crs:LuminanceAdjustmentRed="+10"
+   crs:HueAdjustmentOrange="+15"
+   crs:SaturationAdjustmentOrange="-15"
+   crs:LuminanceAdjustmentOrange="+5"
+   crs:HueAdjustmentYellow="-5"
+   crs:SaturationAdjustmentYellow="-10"
+   crs:LuminanceAdjustmentYellow="-10"
+   crs:HueAdjustmentGreen="+20"
+   crs:SaturationAdjustmentGreen="-10"
+   crs:LuminanceAdjustmentGreen="-5"
+   crs:HueAdjustmentAqua="-12"
+   crs:SaturationAdjustmentAqua="-10"
+   crs:LuminanceAdjustmentAqua="+9"
+   crs:HueAdjustmentBlue="-28"
+   crs:SaturationAdjustmentBlue="-19"
+   crs:LuminanceAdjustmentBlue="-10"
+   crs:HueAdjustmentPurple="+15"
+   crs:SaturationAdjustmentPurple="-30"
+   crs:LuminanceAdjustmentPurple="+5"
+   crs:HueAdjustmentMagenta="+20"
+   crs:SaturationAdjustmentMagenta="-30"
+   crs:LuminanceAdjustmentMagenta="0"
+   crs:ColorGradeGlobalHue="0"
+   crs:ColorGradeGlobalSat="0"
+   crs:ColorGradeGlobalLum="0"
+   crs:SplitToningHighlightHue="44"
+   crs:SplitToningHighlightSaturation="15"
+   crs:ColorGradeHighlightLum="-75"
+   crs:ColorGradeMidtoneHue="0"
+   crs:ColorGradeMidtoneSat="0"
+   crs:ColorGradeMidtoneLum="-44"
+   crs:SplitToningShadowHue="78"
+   crs:SplitToningShadowSaturation="2"
+   crs:ColorGradeShadowLum="-43"
+   crs:ColorGradeBlending="65"
+   crs:SplitToningBalance="0"
+   crs:ConvertToGrayscale="False">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Heartwarming_YoheiS</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Nikon Recipes - Nikon Creators</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"></rdf:li>
+    </rdf:Alt>
+   </crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 21</rdf:li>
+     <rdf:li>35, 29</rdf:li>
+     <rdf:li>76, 53</rdf:li>
+     <rdf:li>136, 111</rdf:li>
+     <rdf:li>188, 170</rdf:li>
+     <rdf:li>255, 223</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
